@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/logo.svg" alt="SAPI Logo" width="150" />
+</p>
+
 # Sistem Manajemen Qurban (SAPI)
 
 Sistem Manajemen Qurban (SAPI) adalah aplikasi berbasis web yang dibangun untuk mempermudah panitia qurban dalam mengelola data mudhohi (pekurban), mustahiq (penerima), hewan qurban, laporan keuangan (RAB), hingga proses pendistribusian daging qurban.
